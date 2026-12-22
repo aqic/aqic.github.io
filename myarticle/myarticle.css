@@ -38,24 +38,24 @@
     margin: 0 0 12px;
 }
 
-/* 结尾独立短句（物是人非 / 物似人非 / 无可奈何…）：不缩进，居中留白 */
+/* 结尾独立短句（物是人非 / 物似人非 / 无可奈何…）：不缩进，居中，橙色 */
 .myarticle-text .myarticle-verse {
     text-indent: 0;
     text-align: center;
     margin: 0 0 4px;
-    color: #FFFFEE;
+    color: #FFC53B;
 }
 
 .myarticle-text .myarticle-verse + .myarticle-verse {
     margin-top: 0;
 }
 
-/* 成文时间：沿用 .ArticleMemo 的灰米色，右对齐 */
+/* 成文时间：位于标题正下方、分隔线之上，居中，沿用 .ArticleMemo 灰米色 */
 .myarticle-date {
-    text-align: right;
+    text-align: center;
     color: #bbbbaa;
     font-size: 13px;
-    margin-top: 20px;
+    margin: 0 0 8px;
 }
 
 /* 底部返回链接 */
