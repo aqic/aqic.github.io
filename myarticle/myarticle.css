@@ -42,9 +42,9 @@
     margin: 0 0 12px;
 }
 
-/* 结尾独立短句（物是人非 / 如怨如慕…）：不缩进，靠左，橙色 */
+/* 结尾独立短句（物是人非 / 如怨如慕…）：与正文同样首行缩进两格，靠左，橙色 */
 .myarticle-text .myarticle-verse {
-    text-indent: 0;
+    text-indent: 2em;
     text-align: left;
     margin: 0 0 4px;
     color: #FFC53B;
