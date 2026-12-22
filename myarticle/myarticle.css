@@ -42,10 +42,10 @@
     margin: 0 0 12px;
 }
 
-/* 结尾独立短句（物是人非 / 物似人非 / 无可奈何…）：不缩进，居中，橙色 */
+/* 结尾独立短句（物是人非 / 如怨如慕…）：不缩进，靠左，橙色 */
 .myarticle-text .myarticle-verse {
     text-indent: 0;
-    text-align: center;
+    text-align: left;
     margin: 0 0 4px;
     color: #FFC53B;
 }

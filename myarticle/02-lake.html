@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 湖上的哀愁 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 湖上的哀愁</h1>
+                    <p class="myarticle-date">2006-08-12 17:20:15</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>很多年前的这个季节，我和同学大乌鸦闲极无聊之际同游玄武湖，从解放门进去，直接去划船。</p>
+                        <p>当时的玄武湖还是收10元门票的，人还不是很多，当日的天气也不错，不像南京平常般的酷热。我们两个半大不小的男生就这么人手一只桨划着一只木船在湖面上飘荡，有一下没一下的划着。</p>
+                        <p>我们偶尔说两句班上的事情，更多的时候是在眯着眼睛看看湖周围的风景以及远处的高楼。水面被微风吹起一圈圈的波澜，不远处的快艇急驰驶过的时候带起的波浪将船小小的托高抛低，星星点点的几只小木船和几只情侣飞碟艇散布在我们的周围，湖上的三个岛渐次有些游客放起风筝，很快借风飞上蓝天，树荫之间几只吊床懒散的晃荡着，地上零落的散着几个空的可乐罐子，远远的是那湖畔在建的商业高楼，巨大的吊臂机在不停的忙碌。</p>
+                        <p>就这样时间仿佛凝固般缓缓流逝。</p>
+                        <p>“如怨如慕，如泣如诉”，同行的大乌鸦不知何时低吟了这么一句，复而又沉寂了下去。</p>
+                        <p>上岸，回宿舍。</p>
+                        <p>当年多愁善感的少年如今都已成人，散落在天涯为生活而奔波。我们都老了吧……</p>
+
+                        <p class="myarticle-verse">如怨如慕，如泣如诉。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
