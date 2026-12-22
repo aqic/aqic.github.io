@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 校园气息 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 校园气息</h1>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>S大的校园不大，贯穿南北东西也就5分钟自行车程，校区的东南角是我们平常上课的地方，一共三栋楼，加上建筑系的系馆，形成一个U字，U字的中间是被十字路分割的四块草坪，整个路网的形状就是一个田字，每当课间时分，田字路上就来来往往的挤满了人。</p>
+                        <p>当年我刚从家乡到南京，被迫开始适应晚上12点睡早上6点起的生活，每天上午的头两节课基本上就是在睡觉中度过，然后醒来、换教室，就这么有点昏的在田字路上走往另一个教室。</p>
+                        <p>田字路上有种奇怪的气息，我也分辨不出来源，或许是旁边的草坪、四周的梧桐，但整个校园里这样的气息别处却没有，某些时候能让有点昏的我更加昏，或者稍微清醒一点。</p>
+                        <p>校园的音乐台在当年似乎特别钟爱辛晓琪，经常在课间广播放她的歌，例如“味道”“俩俩相望”“遗忘”等，而这些歌曲里“遗忘”总是给当年的我一种很异样的感觉。</p>
+                        <p>就这样，独特的气息、田字路、遗忘这三者就这样的形成了一个整体，直接的印在了我的感官里，成为了大学给我的留下的记忆之一。</p>
+                        <p>最近一次走在田字路上已经不记得是什么时候了，只记得当时已经毕业了，并且那熟悉的味道依然还在。</p>
+
+                        <p class="myarticle-verse">物是人非。</p>
+                        <p class="myarticle-verse">物似人非。</p>
+                        <p class="myarticle-verse">无可奈何花落去，燕归来就不知是何昔了。</p>
+
+                        <p class="myarticle-date">2006-08-02 22:13:12</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
