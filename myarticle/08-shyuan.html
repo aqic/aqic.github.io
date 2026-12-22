@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上海往事 之 饮水思源 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">上海往事 之 饮水思源</h1>
+                    <p class="myarticle-date">2007-01-10 21:08:35</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>这也是多年前的事情了，我每次想起来都莫名的伤感。</p>
+                        <p>当时工作在上海，压力不大，薪水不高，工作轻松。上海当时ADSL刚刚开始普及，我所在的公司就拉了一根ADSL网线，让我可以很开心的上网。</p>
+                        <p>水源上我97年的时候就注册了，还沉迷过一段时间的水源聊天室，当年的聊天室极端热闹，一个晚上可以有上百个陌生ID来来往往，两人私聊也很多，东拉西扯的，不像如今般冷清，人人都有面具，环顾四方没有一对私聊的，这么说起来，当年的网络实在是无比纯真。</p>
+                        <p>本科毕业后台湾佬的公司对上网的权限卡的严，还要查排名直接关权限，因此也有一年多没怎么上，直到去了上海。</p>
+                        <p>当时水源的SEU版热火朝天，几个认识的不认识的朋友都在上面胡吹海侃的版聊，从申奥聊到金茂的塔楼，不时有几个别的版的水友过来串门，也有一些各种各样的文字在上面贴着。</p>
+                        <p>当时的大家似乎都很闲，用着用不完的时间和闲情，可以一聊聊一个下午，可以一下回上两三屏贴。</p>
+                        <p>没多久，我继续回SEU读书，依然很开心的在水源混着。只是蓦然的，水源SEU版就这么冷清下来了，毫无征兆毫无理由，一个个ID纷纷的消失。没多久，我在水源也遭受了一次重大打击，黯然离去。之后就只是偶尔上上，为的是保护自己那个存在了快10年的ID。</p>
+                        <p>这些事请我已经很少想起了，只是想起的时候总是有点哀愁。</p>
+
+                        <p class="myarticle-verse">只是，那是我们最好的时光啊……</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

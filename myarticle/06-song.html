@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佛山往事 之 寂寞和歌 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">佛山往事 之 寂寞和歌</h1>
+                    <p class="myarticle-date">2006-09-06 14:36:58</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>那是一段可以说没什么忧虑的日子，在佛山，在公司，除了有些孤单。</p>
+                        <p>刚进公司没多久，处在学习阶段，没有什么太多的事情可以做，每天无非就是看文件做实验。公司的下班很准时，到点基本上该走的都走了，我这样的住在宿舍的单身汉也就只能在宿舍或者办公室打混。</p>
+                        <p>当时还没买电脑，于是天天窝在车间经理的电脑上网听音乐看小说，当时他的机器光驱里完年不变的就是蔡国权，我也因此知道了这个人名和那首我直到现在还在听的歌曲《不装饰你的梦》，当时不知道能在baidu搜歌词，粤语自己也听不大懂，单纯觉得旋律很哀伤，慢慢的也能听懂几句。</p>
+                        <p>于是，夜班的同事们就经常能看到我就这样基本上不动弹的塞着耳机在电脑前从6点半坐到11点。这样的日子一直持续到我买了电脑，开始回宿舍上网。</p>
+                        <p>其实有时候也想当时为什么没有多学点英语什么的，不过自己是个懒散惯了的人，无聊的上网加上哀愁的音乐，就能让一个晚上的寂寞溜走，也凑合罢。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 玩具的记忆 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 玩具的记忆</h1>
+                    <p class="myarticle-date">2006-08-21 17:03:29</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>某天应原公司同事L之邀，去看他的新房顺便蹭一顿美食。坐车穿越了半个南京城，进门一看，一辆婴儿车，接着屋子里传来了小孩的吵闹声。反身一把揪住他的衣领质问到，你偷偷摸摸结了婚不告诉我们不请客也就算了，居然有了儿子也不说一声，他唯唯喏喏的说 岂敢岂敢，两次你都不在南京，没办法啊。</p>
+                        <p>有了孩子的家里显的生气勃勃，四处散落着各式各样的玩具，小孩子在婴儿车里车外开心的爬着走着，同事的夫人慈爱的看着自己的儿子，同事在厨房忙活捣鼓着中午的大餐。一派温馨和谐的景象。</p>
+                        <p>大约两三年后，猛然从共同好友那里听说，L出轨了，离婚了，他原配夫人带着小孩卖掉离婚分到的房子后回了老家。然后就是某一天L突然找共友和我借钱。再然后的某一天，L和我发了条消息，讲述了他出轨的经历，同时也说和我们告别了，以后也不会再联系。</p>
+                        <p>这么多年过去了，我也试图寻找过他，可是他的名字太过普通，已经消失在人海。</p>
+                        <p>我偶尔也会想起他，想起当时的那一幕温馨和谐的家庭场景。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
