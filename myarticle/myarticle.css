@@ -33,11 +33,11 @@
     margin: 16px 0 20px;
 }
 
-/* 正文：沿用 .ArticleText 的字号、字色与行高 */
+/* 正文：比全站 .ArticleText 的 15px 大一号，字色沿用 */
 .myarticle-text p {
-    font-size: 15px;
+    font-size: 16px;
     color: #FFFFEE;
-    line-height: 24px;
+    line-height: 26px;
     text-indent: 2em;
     margin: 0 0 12px;
 }
@@ -107,6 +107,6 @@
 @media (max-width: 600px) {
     .myarticle-body { padding: 4px 0 10px; }
     .myarticle-title { font-size: 18px; }
-    .myarticle-text p { font-size: 15px; line-height: 1.9; }
+    .myarticle-text p { font-size: 16px; line-height: 1.9; }
     .myarticle-list a { font-size: 15px; }
 }
