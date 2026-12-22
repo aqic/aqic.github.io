@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佛山往事 之 微笑涟漪 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">佛山往事 之 微笑涟漪</h1>
+                    <p class="myarticle-date">2006-08-14 09:14:06</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>某日出门去图书馆还书，顺便给手机卡充值。</p>
+                        <p>从33路车下来往对面的银行走，取完钱接下来就是横穿马路。我心不在焉神游天外的往前走，一个穿着绿色服装的小姑娘骑着自行车从我斜上方转过来，然后放慢速度准备横过马路。由于路上正好过来一辆车，小姑娘的自行车突然急刹车，当时的我不知道正在想什么事情，一下没来的及停住，结果就是......在我的脚离小姑娘的自行车轮胎大概只有10cm处的时候，我身体前倾着停了下来。</p>
+                        <p>定神打量了一下那个有些许冒失的姑娘，年纪大约在15~17岁的样子，齐肩发，一身合体的绿色的衣裤，应该是某个中学的校服吧。带着些许的歉意，小姑娘一边笑着一边转过头来。很可爱的脸，有点点的胖，白皙的皮肤，乌亮的眼睛，洋溢着青春的气息，让我顿时觉得自己真的是老了。小姑娘一边吃吃的笑一边抬眼看我然后又转开然后又转过来望望我，可能是想说些什么抱歉的言语吧，大概是因为不好意思或者看着我那张看不出任何喜怒哀乐的扑克脸，终究是没有说出来。</p>
+                        <p>过往的车少了，小姑娘骑着车慢悠悠的远去了，前面的新广场正在举办运动会，里面有很多和她穿着同样校服的孩子们，想必那儿就是她的目的地吧。拐个弯儿，就不见了。</p>
+
+                        <p class="myarticle-verse">青春，夕阳下火热的青春，一去不返的青春。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

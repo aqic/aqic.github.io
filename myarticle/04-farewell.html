@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佛山往事 之 别离 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">佛山往事 之 别离</h1>
+                    <p class="myarticle-date">2006-08-18 13:12:14</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>在佛山O公司宿舍住的那一年，虽然浮躁却也开心，除去每周五天的上班外，和大学生活没有什么区别。</p>
+                        <p>同宿舍的一个哥们A是个从云南过来的，跑过销售，想潜下心来学学技术，还有一个是实习生B，很辛苦的要三班倒。A本身是个内向的人，可鬼使神差的销售生涯，让他形成了很独特的气质，总让我回想的时候觉得诡异。B是个朴实的哥们，每日认认真真干活，晚上过来看我们打游戏，平常话也不多。多出来的另一张床上，一年内，流流转转来来往往也住过不少兄弟，可是印象都不深了，只记得一个年纪比较大的哥们，用很简陋的工具每天晚上做面条给我们吃，至今难以忘怀那极为简单却无比美味的面条。</p>
+                        <p>早春的一个下午，B结束了他的实习生涯，要回四川了，说不会再回来了，会在当地找份工作。于是，带着很简单的一箱行李，在很简单的一顿聚餐后，我和A送他出了公司门，望着他有些矮胖的背影拖着行李远去。我已经不记得这位话不多的哥们的名字，也没有留下他的电话，也许会在某次去四川旅游的路途中偶遇吧，不过我相信即使偶遇，也只会擦肩而过了。</p>
+                        <p>一个月后，A辞职，回云南，离开了我们一起住了1年零7天的宿舍，用他的话来说，就这么结束了多年后的再一次的宿舍生涯，真是有点舍不得。同样是一顿简单的聚餐，一箱随身的行李，我送他出了公司的大门，望着他同样有些矮胖的背影远去。</p>
+                        <p>平淡的宿舍生活其实也没有什么太多可以记录。</p>
+                        <p>送走A的一个月后，我搬离了宿舍，这次，已经没人来送我了。</p>
+                        <p>我很清楚的知道，随着时光的流逝，这些曾经的朋友们的面容终究会变得极浅极淡，逐渐隐没在我的视野。</p>
+
+                        <p class="myarticle-verse">唯有期待下一次的重逢，不知将在何时。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
