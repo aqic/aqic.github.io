@@ -10,6 +10,10 @@
     margin: 0 auto;
     text-align: left;
     padding: 10px 0 20px;
+    /* 中文优先字体栈：全站 body 是 Tahoma, Arial，二者都含 U+201C/U+201D
+       且字形弧度很小，15px 下中文弯引号 “ ” 会被画得像英文直引号。
+       让中文标点与正文走雅黑/苹方，弯引号才呈现标准中文样式。 */
+    font-family: 'Microsoft YaHei', '微软雅黑', 'PingFang SC', 'Hiragino Sans GB', Tahoma, Arial, sans-serif;
 }
 
 /* 文章 / 系列标题：金橙，呼应全站 .news-title 与 .cat-title */
