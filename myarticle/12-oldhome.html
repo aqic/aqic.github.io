@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上海往事 之 鸟瞰旧居 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">上海往事 之 鸟瞰旧居</h1>
+                    <p class="myarticle-date">2008-10-13 15:34</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>某日，使用google卫星地图研究某栋楼盘的朝向。突然想起来想看看当年在上海工作、生活过的地方。</p>
+                        <p>从漕宝路和锦江乐园站这两个我坐地铁最多的地方开始找起。折腾了好半天，找到了当年工作的地方。从卫星图上可以清晰地看到当年中午休息时躺过的那块草坪，甚至当年的躺椅似乎都依稀可辨。顺着当年每天下班回家的路，找到当时住的小区入口。很悲哀的发现，我已经不记得自己住的哪栋房子了，在那个小区里。</p>
+                        <p>7年多过去了，回想起当年的短暂的上海生活场景，如同梦境般的不真实。</p>
+                        <p>只留下一些支离破碎的，很难挖掘出来的回忆。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

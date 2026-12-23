@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 羊角辫 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 羊角辫</h1>
+                    <p class="myarticle-date">2010-12-05 22:51</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>同样的，也是很多年以前的事情。当时刚进大学，懵懵懂懂。</p>
+                        <p>某日的一个下午，和同为SNB的另一个同学下楼，去操场打羽毛球。打着打着自己的球烂了，正好旁边有一对女生在打球，我和同学商量一下，很恬不知耻的凑过去要求一起打。</p>
+                        <p>当年的我们，单纯无杂念，直接就冲上去说我们的球坏了，一起打吧。两个女生或许是看了看我们两稚气的脸，同意了。</p>
+                        <p>其中一个女生的样子我完全没有印象了，或者说我完全就没有有过印象。而另外一个女孩，却清晰地萦绕在脑海里颇长的一段时间，到了十余年后的今年，仍然有两条羊角辫的印象存留。说不上漂亮吧，貌似也不高吧，皮肤也不怎么样吧，印象已经极远极淡了。</p>
+                        <p>打了一会儿，也无话，和同学准备走了。刚走没两步，我和同学说，估计那两小女孩和我们差不多大吧？我同学毕竟稍长一些，很肯定的说绝对比我们大。</p>
+                        <p>傻乎乎的我真的直接冲上去就问她们的年龄……两个女孩笑了笑，无视了我的问题，我也很无趣的走开。</p>
+                        <p>回去后很长的一段时间内，脑海里都是羊角辫女孩的影子，告诉了一个更年长一些的交际广的同学，他很不在意的笑了笑，说帮我留意。再之后很长的一段时间内，晚上一个个自习教室的走，希望能再次看见那个身影。</p>
+                        <p>然后，就没有然后了。</p>
+                        <p>就这样，一场半小时不到的羽毛球、一段青涩的回忆、一个擦肩而过再也未曾出现的人。在十余年后的一天里，就这样被回忆起来。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

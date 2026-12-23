@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岭南往事 之 海口夜奔 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">岭南往事 之 海口夜奔</h1>
+                    <p class="myarticle-date">2008/4/24 16:55:16</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>这是一次时间很短且很烦的出差。21日确定要去海口，中午去买火车票，人太多放弃了。22日中午的飞机，入住酒店。23日晚6点之前一直在组织排练，干活，睡觉。6点确定了拜访事宜，8点45前后拜访完毕。于是开始订票，机票不能预定了。看着酒店外的寒风冷雨，看着电脑上那个没听说过的航空公司的名字，想着从来没做过的火车轮渡，掂量着领导让我24日早上必须回去的命令。</p>
+                        <p>于是下定决心！坐火车！在酒店前台要车，说40-50就可以到火车站了。但是没有了，于是出门，看到第一辆出租谈好60的价。</p>
+                        <p>上车，在海口的夜色里一路飞奔。海口一路上车不多，可能是因为拉到一个大单的原因，司机很开心的和我一路聊天，同时指点海口的一些风土人情。一路的交通都很顺畅，除了几个红灯。椰树（or棕榈树）不停的在视野中后退，感觉还是很爽的。</p>
+                        <p>海口秀英港附近，一条巨大无比的货车长龙在排队，司机一边在大货柜车中穿梭一边和我说这些车是在等着过江。狂奔了半个小时之后，顺利抵达海口火车站，掏钱买单，司机居然没得找，于是去旁边的小卖部买水换零钱。</p>
+                        <p>我和卖货的小姑娘说，你们火车站可真偏远啊，小姑娘支支吾吾说没骗啊。哦，原来她听成我说海口火车站真骗啊。买了两瓶水，一个能吹出汽笛声的海螺，交了车钱，又是一路狂奔到买票点，居然还有卧铺票，立刻买了进站。</p>
+                        <p>至此，夜奔完毕。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

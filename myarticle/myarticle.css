@@ -42,6 +42,18 @@
     margin: 0 0 12px;
 }
 
+/* 正文内附带的原文外部链接行：小字灰米色，链接用全站外链青色 */
+.myarticle-text .myarticle-link {
+    font-size: 13px;
+    color: #bbbbaa;
+    overflow-wrap: anywhere;
+    margin-bottom: 16px;
+}
+
+.myarticle-text .myarticle-link a {
+    color: #66FFFF;
+}
+
 /* 结尾独立短句（物是人非 / 如怨如慕…）：与正文同样首行缩进两格，靠左，橙色 */
 .myarticle-text .myarticle-verse {
     text-indent: 2em;

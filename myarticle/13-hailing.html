@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岭南往事 之 海陵岛的海 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">岭南往事 之 海陵岛的海</h1>
+                    <p class="myarticle-date">2008/5/29 23:43:31</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>这几天的会议被安排在阳江的海陵岛，住在一个什么都乱七八糟的酒店里。唯一的好就是面朝大海。当然，现在是夏天，春暖花开是没有的。</p>
+                        <p>昨天的太阳特别大，因此也就4点钟的时候到海边随便走了走就回酒店。</p>
+                        <p>今天下午天气阴阴的，岛上的山顶云雾缭绕，颇有些妖气重重的样子。站在海滩放眼望去，海的尽头黑云乌压压得的一大片，似乎转眼就要扑了过来。带着咸味的海风不大，仅可吹起一片片的衣角。</p>
+                        <p>整个沙滩有大概2公里多长，可是却见不到一个游泳的和任何游泳辅助标志，而且海滩上的贝壳也极少。岸边三三两两的人在沙滩上漫步，往沙滩里趟水。</p>
+                        <p>风不大，海浪却不小，一重重的往岸边扑来，溅起漫天的水花。沿着沙滩一路前行即是一堆堆的乱石，被海水冲刷得圆润无比。一个当地渔民站在齐腰深的海水中，不停的用一个网在潮水上来时埋入水中，退下时捞起来，如此反复。我和同行的几个白云机场公司的朋友，很好奇地凑上去看渔民捞出来的东西，大概5分钟多点，渔民捞上来有10来个海胆，1~2斤左右的贝壳，以及垃圾无数，其中还见到了一个梭子蟹的壳。这些贝壳就是渔民的晚餐。</p>
+                        <p>继续前行，沙滩已经没有了，一路都是礁石，我们就想办法爬到最靠海的礁石上拍照，摆好各种姿势等待大浪的扑来。结果就是一个大浪打下来，站在礁石上的人浑身湿透。路的尽头是一堆极为巨大的乱石，其中一块最平整的四方形的石头被当地人称为钓鱼台。我们依次在台上拍照留念。</p>
+                        <p>乱石穿空，惊涛拍岸，站在钓鱼台上，迎着一个个扑面而来的大浪，感受着那飞过头顶、沾湿衣物的浪花，惟有感叹大自然那人类无法抗拒的力量。</p>
+                        <p>短短的一段海边小路，一路海风、一路浪花，实在是不可多得的惬意。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

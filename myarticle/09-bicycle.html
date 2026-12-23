@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 自行车和周末 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 自行车和周末</h1>
+                    <p class="myarticle-date">2007-02-13 23:40:53</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>也是多年以前，第一份工作的时候，在离公司走路40分钟的地方和同事合租了一套房子，一共呆了半年多。离公司有点远，但也没办法，于是买了辆自行车，每天骑车上下班，当然，自行车的技术也在这段时间内突飞猛进，从一开始的战战兢兢碰到事情就捏刹车脚点地到能够自如的穿行于南京上下班时间的千军万马之中。</p>
+                        <p>其时住在南京的西南角，在当年是个比较偏僻的地方，现在不一样了，和合租的同事不大合得来，互相看着不爽，但也凑合着住了下来，基本上就不怎么来往。每到周末一个人无聊的时候要么去公司打游戏，要么就是一个人独自骑着自行车沿着某条马路一路骑下去。</p>
+                        <p>周围应该属于城乡结合部，随处可见零星的菜地什么的，但也有不少片区的工厂，一路骑过就到了郁郁葱葱的近郊，放眼望去都是碧绿的颜色，伴以一条弯弯转转的灌溉用的水渠，几个农家的孩子在水边开心的玩耍，虽然水看起来并不是非常干净的样子（待续），顺着小路骑下去到了尽头就汇入了一条类似国道的大马路，于是原路折回。</p>
+                        <p>还有的一次就是误入一个烂菜园，踩了满脚满车的黄泥，差点摔倒，很狼狈的回来了。</p>
+                        <p>这些青草和黄土总能让我有思乡的情怀，清新的空气中甚至依稀有些熟悉的味道在飘荡。</p>
+                        <p>只是，在广州、广东，却一直没有找到这样的感觉的。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

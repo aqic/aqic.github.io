@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 俩俩相忘 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 俩俩相忘</h1>
+                    <p class="myarticle-date">2007-08-30 13:42</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>当年的S大的广播员喜欢辛晓琪，这点我在之前的往事里提到了，不过我并不特别喜欢某位歌手，只会特别喜欢某几首歌，比如《俩俩相忘》、比如《天长地久》，比如……</p>
+                        <p>那时，大一或许大二吧，对流行音乐的感觉仅仅停留在郑智化和小虎队，而且由于高中阶段严酷的压力，对他们也知之不详，让我受到流行音乐的影响是南京几个电台。当年的南京音乐台的8点主打夜色温柔就是先播一个缠绵悱恻的爱情故事后，配上一首缠绵悱恻的音乐。其时宿舍里不少光棍兄弟都喜欢听，每天的收音机都是必开的。因此，这些缠绵悱恻的音乐也就开始侵入我的听觉。</p>
+                        <p>某一段日子里迷恋最深的就是《俩俩相忘》，这首歌是倚天屠龙记的主题曲，歌词也并不涵盖什么浓情蜜意的语句，也就是说，不是情歌。现在想来，或与是电台主持用来安慰那些故事中失意的人儿的吧？教导他们要眼界开阔，不要拘泥于过去，或者等等。当年的我还是个懵懂少年，也就只能听旋律，看歌词。婉约的旋律，空灵的歌词，都深深触动自己的心弦，和自己的某些信念深度契合。</p>
+                        <p>转眼已是十余载光阴。</p>
+                        <p>其间，不乏开心快乐、纵情欢笑，却也少不了悲欢离合，爱恨交织。随着时间的流逝，不过化作往事如烟。</p>
+                        <p>谁都有那么一两件往事，纵然如同珍宝一般诉说着，可那又能怎么样呢？</p>
+
+                        <p class="myarticle-verse">且拈花一朵，笑看风流浪里摇。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

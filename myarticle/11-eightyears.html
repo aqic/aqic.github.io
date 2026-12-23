@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金陵往事 之 八年一瞬 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">金陵往事 之 八年一瞬</h1>
+                    <p class="myarticle-date">2007-11-15 13:04</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p class="myarticle-link"><a href="http://www.gamespot.com.tw/reviews/movie_tycoon/ss01.html" target="_blank" rel="noopener noreferrer">http://www.gamespot.com.tw/reviews/movie_tycoon/ss01.html</a></p>
+                        <p>8年过去了，当年的场景已经模糊不清了，做这个游戏的一帮兄弟们也风流云散了，只有那么几个还停留在我的MSN上，但由于现实距离的遥远，也只是偶尔的聊那么一两句。</p>
+                        <p>那是一段无忧无虑的时光</p>
+                        <p>不用担心考试不过、不用担心花钱太多、几乎什么都不用担心、不用操心人际关系</p>
+                        <p>那是我到目前为止人生中最快乐的时光</p>
+                        <p>就这么不知不觉地过去了八年</p>
+                        <p>10个月</p>
+                        <p>两个策划、四个程序员、前后N个美工</p>
+                        <p>三次以上的大改</p>
+                        <p>唧唧歪歪的测试团队</p>
+                        <p>凌晨4点Release后的大排面、牛肉面</p>
+                        <p>还有那某策划所写的，曾经在网上出现过、我没保存、随后又消逝的开发日记。</p>
+
+                        <p class="myarticle-verse">你们都去哪了？</p>
+                        <p class="myarticle-verse">你们都在哪儿？</p>
+                        <p class="myarticle-verse">曾经的时光你们还记得吗？</p>
+                        <p class="myarticle-verse">我可是从来没有忘记的……</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
