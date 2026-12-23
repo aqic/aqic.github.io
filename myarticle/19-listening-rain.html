@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云梦往事 之 听雨 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">云梦往事 之 听雨</h1>
+                    <p class="myarticle-date">2024.02.04</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>晚饭后和友人一同散步，天色已晚，寒风冷雨、扑面如刀，但一路谈笑却也颇有意趣。</p>
+                        <p>途中突逢大雨，因是市郊，村屋甚多，故避雨屋边雨棚下。</p>
+                        <p>雨棚面积颇大，堆放着一些农家杂物，地上恰好有个破盆，碎边散落周围。</p>
+                        <p>漫天雨落，打在棚上噼啪作响；雨沿边坠，落在盆中滴答有声。</p>
+                        <p>此时此刻，此情此景，唯有一词回响：</p>
+                        <p>“少年听雨歌楼上，红烛昏罗帐。壮年听雨客舟中，江阔云低、断雁叫西风。</p>
+                        <p>而今听雨僧庐下，鬓已星星也。悲欢离合总无情，一任阶前、点滴到天明。”</p>
+                        <p>随后我和友人提起这首词，友人抚掌大笑说想到的是另外一首：</p>
+                        <p>“莫听穿林打叶声，何妨吟啸且徐行。竹杖芒鞋轻胜马，谁怕？ 一蓑烟雨任平生。</p>
+                        <p>料峭春风吹酒醒，微冷，山头斜照却相迎。回首向来萧瑟处，归去，也无风雨也无晴。”</p>
+                        <p>嘿，和俗务缠身的我不一样，友人一直以来生活富足，工作顺心，想到的词都这么洒脱。</p>
+                        <p>雨停的很快，不过屋顶的积雨还在淅淅沥沥的沿着屋檐落下，滴在雨棚上。</p>
+                        <p>估计真的会点滴到天明了。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>

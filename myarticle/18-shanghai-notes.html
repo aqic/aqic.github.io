@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上海往事 之 出差偶记 - 橙色流星</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="myarticle.css">
+    <link rel="icon" href="/image/logo.webp" type="image">
+</head>
+
+<body>
+    <!-- 页头页脚加载 -->
+    <script>
+        fetch('/components/header.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('header-container').innerHTML = data; });
+        fetch('/components/footer.html')
+            .then(response => response.text())
+            .then(data => { document.getElementById('footer-container').innerHTML = data; });
+    </script>
+
+    <div class="container">
+        <div id="header-container"></div>
+
+        <main class="main-content">
+            <section class="main-section">
+                <div class="myarticle-body">
+                    <h1 class="myarticle-title">上海往事 之 出差偶记</h1>
+                    <p class="myarticle-date">2020.08.20</p>
+                    <hr class="myarticle-hr">
+
+                    <div class="myarticle-text">
+                        <p>前些日子出差至上海，住在可以直接望到东方明珠的酒店中，望一眼明珠塔，不禁回想起25年前，在去往南京读书的转车过程中，首次乘坐了地铁到人民公园下来步行15分钟到外滩观光的场景。</p>
+                        <p>已经二十五年了。。回想这些年在南京、上海、佛山、广州、珠海、东莞四处飘荡的时光，胡诌一曲西江月，聊以纪念。</p>
+                        <p>六朝松涛似海，明珠浦江如虹。二十余载逐东风，烟雨松湖一梦。</p>
+                        <p>曾踏禅城寻古，也临横琴望潮。江南岭北长飘摇，明月离人曾照。</p>
+                        <p>稍微修改：</p>
+                        <p>六朝松涛似海，明珠浦江如虹。廿年意气付东风，烟雨松湖一梦。</p>
+                        <p>曾踏禅城寻古，也临横琴望潮。江南岭北长飘摇，明月离人曾照。</p>
+                    </div>
+
+                    <div class="myarticle-back">✦ <a href="index.html">返回往事系列</a>　｜　<a href="/index.html">返回首页</a></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+</body>
+</html>
